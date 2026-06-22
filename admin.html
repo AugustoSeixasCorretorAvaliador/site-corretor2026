@@ -4,6 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Admin | Augusto Seixas</title>
+  <script>
+    (function () {
+      const password = "site-corretor2026";
+      if (sessionStorage.getItem("site-corretor2026-admin") === "ok") return;
+      const answer = prompt("Digite a senha do painel administrativo:");
+      if (answer === password) {
+        sessionStorage.setItem("site-corretor2026-admin", "ok");
+        return;
+      }
+      alert("Senha incorreta.");
+      location.href = "index.html";
+    })();
+  </script>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body class="admin-body">
