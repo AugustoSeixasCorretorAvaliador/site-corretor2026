@@ -38,6 +38,7 @@
     return [
       item.area,
       item.bedrooms ? `${item.bedrooms} dorm.` : "",
+      item.suites ? `${item.suites} suite${item.suites > 1 ? "s" : ""}` : "",
       item.bathrooms ? `${item.bathrooms} banho` : "",
       item.parking ? `${item.parking} vaga` : "",
       `Ref. ${item.ref}`
