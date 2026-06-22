@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Augusto Seixas | Imoveis em Niteroi e Regiao</title>
+  <meta name="description" content="Catalogo de imoveis de Augusto Seixas, corretor imobiliario em Niteroi e regiao.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Augusto Seixas">
+      <span class="brand-mark">AS</span>
+      <span><strong>Augusto Seixas</strong><small>Corretor Imobiliario | CRECI-RJ 105921</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#catalogo">Imoveis</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="search-band" id="catalogo">
+      <div>
+        <p class="eyebrow">Vitrine atualizada</p>
+        <h1>Imoveis selecionados em Niteroi, Marica, Mangaratiba e Sao Goncalo</h1>
+      </div>
+      <form class="filters" id="filters">
+        <label>Busca<input id="q" type="search" placeholder="bairro, codigo, cidade"></label>
+        <label>Finalidade<select id="purpose"><option value="">Todas</option></select></label>
+        <label>Tipo<select id="type"><option value="">Todos</option></select></label>
+        <label>Cidade<select id="city"><option value="">Todas</option></select></label>
+        <button type="reset">Limpar</button>
+      </form>
+    </section>
+
+    <section class="content-grid">
+      <aside class="summary-panel">
+        <strong id="totalCount">0 imoveis</strong>
+        <span>Dados migrados do site estatico atual.</span>
+        <a class="whatsapp" href="https://wa.me/5521985653880" target="_blank" rel="noreferrer">Chamar no WhatsApp</a>
+      </aside>
+      <div class="listing" id="listing"></div>
+    </section>
+  </main>
+
+  <dialog id="propertyDialog" class="property-dialog">
+    <button class="close" data-close aria-label="Fechar">x</button>
+    <div id="propertyDetail"></div>
+  </dialog>
+
+  <footer id="atendimento" class="footer">
+    <div>
+      <strong>Augusto Seixas - Corretor Imobiliario</strong>
+      <span>CRECI-RJ 105921</span>
+    </div>
+    <div>
+      <a href="tel:+5521985653880">(21) 98565-3880</a>
+      <a href="mailto:augustosseixas@gmail.com">augustosseixas@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="data/imoveis.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
