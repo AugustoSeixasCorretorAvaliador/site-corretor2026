@@ -45,6 +45,8 @@ textarea { resize: vertical; }
 .status { width: fit-content; background: #ecf4f7; color: var(--brand); border-radius: 999px; padding: 5px 9px; font-size: 12px; font-weight: 700; text-transform: uppercase; }
 .status.sob-proposta { background: #fff1d4; color: #8d5c00; }
 .price { font-size: 22px; font-weight: 800; color: var(--brand); }
+.costs { display: grid; gap: 4px; color: var(--muted); font-size: 14px; }
+.costs span { display: block; }
 .facts { display: flex; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 13px; }
 .facts span { border: 1px solid var(--line); border-radius: 999px; padding: 6px 8px; background: #fff; }
 

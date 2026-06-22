@@ -45,6 +45,18 @@
     ].filter(Boolean);
   }
 
+  function costs(item) {
+    return [
+      item.condo ? `Condominio: ${item.condo}` : "",
+      item.iptu ? `IPTU: ${item.iptu}` : ""
+    ].filter(Boolean);
+  }
+
+  function costsHtml(item) {
+    const items = costs(item);
+    return items.length ? `<div class="costs">${items.map((cost) => `<span>${cost}</span>`).join("")}</div>` : "";
+  }
+
   function card(item) {
     const el = document.createElement("article");
     el.className = "property-card";
@@ -55,6 +67,7 @@
         <span class="status ${item.status}">${statusLabel(item.status)}</span>
         <h2>${item.type}, ${item.neighborhood}</h2>
         <span class="price">${item.price || "Consulte"}</span>
+        ${costsHtml(item)}
         <p>${item.summary || ""}</p>
         <div class="facts">${facts(item).map((fact) => `<span>${fact}</span>`).join("")}</div>
       </div>`;
@@ -91,6 +104,7 @@
           <span class="status ${item.status}">${statusLabel(item.status)}</span>
           <h1>${item.title}</h1>
           <span class="price">${item.price || "Consulte"}</span>
+          ${costsHtml(item)}
           <div class="facts">${facts(item).map((fact) => `<span>${fact}</span>`).join("")}</div>
           <p>${item.description || item.summary || ""}</p>
           <ul class="feature-list">${(item.features || []).map((feature) => `<li>${feature}</li>`).join("")}</ul>
