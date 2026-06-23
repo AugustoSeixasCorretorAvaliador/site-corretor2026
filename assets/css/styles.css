@@ -25,6 +25,18 @@ button:hover, .import-btn:hover { border-color: var(--brand); }
 .nav a, .nav button, .import-btn { text-decoration: none; font-size: 14px; }
 .import-btn input { display: none; }
 
+.hero-top { position: relative; min-height: 640px; display: grid; align-content: start; gap: 0; background: linear-gradient(rgba(9,12,18,.26), rgba(9,12,18,.42)), url("../../img/imagensmidia/topo-chave-casa.jpg") center/cover; color: #fff; }
+.utility-bar { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 8px clamp(16px, 4vw, 48px); background: rgba(17,18,24,.88); color: rgba(255,255,255,.78); font-size: 14px; }
+.utility-bar nav, .hero-nav { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.utility-bar a, .hero-nav a { color: #fff; text-decoration: none; }
+.hero-nav { justify-content: space-between; padding: 20px clamp(16px, 4vw, 48px); }
+.hero-logo img { width: clamp(150px, 14vw, 220px); height: auto; display: block; box-shadow: 0 16px 34px rgba(0,0,0,.24); }
+.hero-nav .nav { margin-left: auto; gap: 26px; text-shadow: 0 2px 8px rgba(0,0,0,.45); font-weight: 700; }
+.phone-pill { background: var(--brand); border-radius: 4px; padding: 12px 16px; font-weight: 800; box-shadow: 0 8px 20px rgba(0,0,0,.2); }
+.hero-title { margin: 34px 0 0; padding: 0 clamp(16px, 4vw, 48px); text-align: center; border-top: 1px solid rgba(255,255,255,.2); border-bottom: 1px solid rgba(255,255,255,.16); }
+.hero-title h1 { max-width: none; padding: 28px 0; color: #fff; font-size: clamp(42px, 5.4vw, 74px); font-weight: 100; letter-spacing: 0; text-shadow: 0 4px 22px rgba(0,0,0,.34); }
+.hero-search { width: min(1410px, calc(100% - 88px)); margin: 188px auto 0; padding: 20px; background: rgba(21,92,122,.96); border-radius: 4px; box-shadow: 0 20px 50px rgba(0,0,0,.22); }
+.hero-search label { color: #fff; }
 .search-band { display: grid; grid-template-columns: minmax(260px, 420px) 1fr; gap: 28px; padding: 44px clamp(16px, 4vw, 48px) 24px; background: #fff; border-bottom: 1px solid var(--line); }
 .eyebrow { color: var(--accent); font-weight: 700; margin: 0 0 8px; text-transform: uppercase; font-size: 12px; }
 h1, h2 { margin: 0; line-height: 1.08; }
@@ -103,5 +115,10 @@ textarea { resize: vertical; }
   .search-band, .content-grid, .detail, .admin-layout, .broker-section, .footer-grid { grid-template-columns: 1fr; }
   .filters, .form-grid { grid-template-columns: 1fr; }
   .brand-logo { width: 68px; height: 56px; }
+  .hero-top { min-height: auto; padding-bottom: 24px; }
+  .utility-bar, .hero-nav { align-items: flex-start; flex-direction: column; }
+  .hero-nav .nav { margin-left: 0; gap: 14px; }
+  .hero-title { margin-top: 16px; text-align: left; }
+  .hero-search { width: calc(100% - 32px); margin-top: 24px; }
   .whatsapp-float { left: 16px; right: 16px; text-align: center; }
 }

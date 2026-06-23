@@ -9,26 +9,32 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="Augusto Seixas">
-      <img class="brand-logo" src="logo.jpg" alt="Augusto Seixas">
-      <span><strong>Augusto Seixas</strong><small>Corretor Imobiliario | CRECI-RJ 105921</small></span>
-    </a>
-    <nav class="nav">
-      <a href="#catalogo">Imoveis</a>
-      <a href="#corretor">Corretor</a>
-      <a href="#atendimento">Atendimento</a>
-      <a href="admin.html">Admin</a>
-    </nav>
-  </header>
-
   <main>
-    <section class="search-band" id="catalogo">
-      <div>
-        <p class="eyebrow">Vitrine atualizada</p>
-        <h1>Imoveis selecionados em Niteroi, Marica, Mangaratiba e Sao Goncalo</h1>
+    <section class="hero-top" id="catalogo">
+      <div class="utility-bar">
+        <span>Rua Lopes Trovao 134 - Icarai - Niteroi</span>
+        <nav>
+          <a href="./">Inicial</a>
+          <a href="#corretor">O Corretor</a>
+          <a href="#catalogo">Pesquisa Completa</a>
+        </nav>
       </div>
-      <form class="filters" id="filters">
+      <div class="hero-nav">
+        <a class="hero-logo" href="./" aria-label="Augusto Seixas">
+          <img src="logo.jpg" alt="Augusto Seixas">
+        </a>
+        <nav class="nav">
+          <a href="#catalogo">Imoveis</a>
+          <a href="#corretor">Corretor</a>
+          <a href="#atendimento">Atendimento</a>
+          <a href="admin.html">Admin</a>
+        </nav>
+        <a class="phone-pill" href="tel:+5521985653880">21985653880</a>
+      </div>
+      <div class="hero-title">
+        <h1>O seu imovel esta aqui!</h1>
+      </div>
+      <form class="filters hero-search" id="filters">
         <label>Busca<input id="q" type="search" placeholder="bairro, codigo, cidade"></label>
         <label>Finalidade<select id="purpose"><option value="">Todas</option></select></label>
         <label>Tipo<select id="type"><option value="">Todos</option></select></label>
