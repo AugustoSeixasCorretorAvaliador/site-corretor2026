@@ -83,6 +83,10 @@ textarea { resize: vertical; }
 .bank-strip { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; padding: 16px clamp(16px, 4vw, 48px); background: #fff; color: var(--muted); }
 .bank-strip img { max-height: 28px; width: auto; object-fit: contain; }
 .whatsapp-float { position: fixed; right: 18px; bottom: 18px; z-index: 20; background: #21c765; color: #fff; text-decoration: none; padding: 14px 18px; border-radius: 999px; font-weight: 800; box-shadow: 0 16px 34px rgba(0,0,0,.2); }
+.policy-page { min-height: calc(100vh - 91px); padding: 46px clamp(16px, 4vw, 48px); background: #fff; }
+.policy-content { max-width: 860px; display: grid; gap: 16px; }
+.policy-content p { margin: 0; color: var(--muted); line-height: 1.7; }
+.policy-content a:not(.outline-link) { color: var(--brand); font-weight: 700; }
 
 .admin-layout { display: grid; grid-template-columns: 360px 1fr; gap: 22px; padding: 24px clamp(16px, 4vw, 48px); }
 .admin-list, .editor { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
