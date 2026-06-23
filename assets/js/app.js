@@ -121,7 +121,7 @@
   filters.addEventListener("input", render);
   filters.addEventListener("reset", () => setTimeout(render));
 
-  fillSelect(fields.purpose, unique("purpose"));
+  fillSelect(fields.purpose, [...new Set(["Venda", "Aluguel", "Permuta", ...unique("purpose")])]);
   fillSelect(fields.type, unique("type"));
   fillSelect(fields.city, unique("city"));
   render();
