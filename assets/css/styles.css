@@ -124,3 +124,8 @@ textarea { resize: vertical; }
   .hero-search { width: calc(100% - 32px); margin-top: 24px; }
   .whatsapp-float { left: 16px; right: 16px; text-align: center; }
 }
+
+/* Preserve the full vertical artwork on listing cards and in the gallery. */
+.property-card img[src$="/ap18787/story.webp"],
+.gallery img:first-child[src$="/ap18787/story.webp"] { object-fit: contain; background: #06233a; }
+.gallery img:first-child[src$="/ap18787/story.webp"] { max-height: 75vh; }

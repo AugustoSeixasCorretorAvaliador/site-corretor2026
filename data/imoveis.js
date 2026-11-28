@@ -102,6 +102,7 @@ window.IMOVEIS_SEED = [
       "Salão de festas"
     ],
     "images": [
+      "assets/imoveis/ap18787/story.webp",
       "assets/imoveis/ap18787/vista-mar.jpg",
       "assets/imoveis/ap18787/suite-principal.jpg",
       "assets/imoveis/ap18787/segunda-suite.jpg",
